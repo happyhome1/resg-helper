@@ -1,0 +1,22 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# PyInstaller build outputs (EXE is distributed via GitHub Releases)
+build/
+dist/
+
+# Runtime local data & user-specific config
+cache/
+logs/
+config.json
+config.json.bak
+*.tmp
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
